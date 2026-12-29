@@ -1,0 +1,7 @@
+{
+ "variant": {
+  "filter": "age>=30"
+ },
+ "n": 1600,
+ "cases": 223
+}

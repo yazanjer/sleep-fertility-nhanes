@@ -1,0 +1,8 @@
+{
+ "n_train": 1053,
+ "cases_train": 116,
+ "n_test": 1594,
+ "cases_test": 189,
+ "boot": 2000,
+ "commit": "998968224a0adb854a592700590fbddd0f5a6adc"
+}

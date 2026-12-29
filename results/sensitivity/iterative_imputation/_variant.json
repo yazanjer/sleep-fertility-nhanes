@@ -1,0 +1,7 @@
+{
+ "variant": {
+  "imputer": "iterative"
+ },
+ "n": 2647,
+ "cases": 305
+}

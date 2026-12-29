@@ -1,0 +1,11 @@
+{
+ "variant": {
+  "data": "HIP",
+  "feature_sets": [
+   "C_h",
+   "CS_h"
+  ]
+ },
+ "n": 3752,
+ "cases": 442
+}

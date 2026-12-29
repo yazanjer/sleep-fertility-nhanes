@@ -1,0 +1,35 @@
+# SP-15 experiment plan (all numbers in the paper come from runs of this file)
+outcome: y              # RHQ074 == 1 (ever tried >= 12 months to become pregnant without success)
+outer_k: 5
+inner_k: 3
+n_iter: 12              # random-search configurations per model per outer fold
+repeats: 5              # outer repeats (seeds 0-4)
+imputer: median
+weight_train: false     # survey weights used for evaluation; weighted training is a sensitivity analysis
+
+main:
+  feature_sets: [C, S, CS]
+  models: [LR, RF, XGB, LGBM, CAT]
+extended:               # cycle P only (weekend/free-day sleep timing asked only in 2017-2020)
+  feature_sets: [C, CS, CSX, SX]
+  models: [LR, RF, XGB, LGBM, CAT]
+tabpfn:
+  feature_sets: [C, CS]
+  repeats: 3
+
+sensitivity:            # each: overrides + subset; feature sets C vs CS; 5 repeats, all five tuned models
+  repeats: 5
+  models: [LR, RF, XGB, LGBM, CAT]
+  variants:
+    outcome_rhq076: {outcome: y_rhq076}
+    exclude_pregnant: {filter: pregnant_now==0}
+    complete_case: {filter: complete_case}
+    weighted_training: {weight_train: true}
+    iterative_imputation: {imputer: iterative}
+    age_30_44: {filter: age>=30}
+    cycles_HIP_harmonised: {data: HIP, feature_sets: [C_h, CS_h]}
+
+temporal:               # train 2015-2016 (I), test 2017-March 2020 (P)
+  models: [LR, RF, XGB, LGBM, CAT]
+  feature_sets: [C, CS]
+  boot: 2000

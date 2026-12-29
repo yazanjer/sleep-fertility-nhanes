@@ -1,0 +1,91 @@
+{
+ "flow": {
+  "all_participants": 10175,
+  "women_20_44": 1309,
+  "mec_examined": 1262,
+  "rhq074_answered": 1106,
+  "rhq074_answered_cases": 137,
+  "accelerometer_data": 1000,
+  "valid_days_ge3": 863,
+  "valid_days_ge4": 827,
+  "cases": 108,
+  "nights_ge3": 821,
+  "weighted_prevalence": 0.1363732591762363,
+  "missing": {
+   "act_sleep_dur": 42,
+   "act_sleep_dur_sd": 42,
+   "act_mid": 42,
+   "act_mid_sd": 42,
+   "act_eff": 42,
+   "act_day_sleep": 0,
+   "act_sri": 3,
+   "act_is": 3,
+   "act_iv": 3,
+   "act_ra": 3,
+   "act_l5_onset": 3,
+   "act_m10_onset": 3,
+   "act_mims": 3,
+   "cdi": 42
+  }
+ },
+ "files": {
+  "DEMO_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.xpt",
+   "bytes": 3833200,
+   "md5": "fe59a58ba1a5cc4814d7e6db4ebe820e"
+  },
+  "RHQ_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/RHQ_H.xpt",
+   "bytes": 1338640,
+   "md5": "300068389fcee85c0f5ecaac237f8565"
+  },
+  "SLQ_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/SLQ_H.xpt",
+   "bytes": 208160,
+   "md5": "e983f51a935044caa9341248ca99b6d0"
+  },
+  "BMX_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/BMX_H.xpt",
+   "bytes": 2045520,
+   "md5": "c5bc2b552c8cd33f10557fd16b747920"
+  },
+  "SMQ_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/SMQ_H.xpt",
+   "bytes": 2170000,
+   "md5": "4e4ea631cc9d9672a6bc9c30d0986082"
+  },
+  "ALQ_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/ALQ_H.xpt",
+   "bytes": 476080,
+   "md5": "a95ec1cb76dfe3fd778e957c04fce4b5"
+  },
+  "DPQ_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DPQ_H.xpt",
+   "bytes": 523680,
+   "md5": "0936d7ff6ff932abd5d48826d5e0a3cf"
+  },
+  "DIQ_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DIQ_H.xpt",
+   "bytes": 4228960,
+   "md5": "e3e54401502f4d29f8649764268571e6"
+  },
+  "PAQ_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/PAQ_H.xpt",
+   "bytes": 7297920,
+   "md5": "2ef54507f571b123e17fc0bfd1047b74"
+  },
+  "PAXHR_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/PAXHR_H.xpt",
+   "bytes": 144753200
+  },
+  "PAXDAY_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/PAXDAY_H.xpt",
+   "bytes": 7318800
+  },
+  "PAXHD_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/PAXHD_H.xpt",
+   "bytes": 438800
+  }
+ },
+ "commit": "e3a2625b6963680f7a525d96c29eefce441baac3"
+}
